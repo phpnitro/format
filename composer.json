@@ -1,0 +1,21 @@
+{
+    "name": "phpnitro/format",
+    "description": "PhpNitro's format package — formatting helpers (Engine\\Format\\*).",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.1"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^13.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "Engine\\Format\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Engine\\Format\\Tests\\": "tests/"
+        }
+    }
+}
