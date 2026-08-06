@@ -1,0 +1,18 @@
+{
+    "name": "phpnitro/format",
+    "description": "PhpNitro's format package — formatting helpers plus grapheme-cluster-aware string operations (Engine\\Format\\*).",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Engine\\Format\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Engine\\Format\\Tests\\": "tests/"
+        }
+    }
+}
